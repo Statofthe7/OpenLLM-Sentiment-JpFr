@@ -1,4 +1,3 @@
-# OpenLLM-Sentiment-JpFr
 
 ```markdown
 # Open-Weight LLM Sentiment Classification: French & Japanese Benchmark
@@ -64,7 +63,7 @@ pip install transformers accelerate bitsandbytes scipy statsmodels scikit-learn 
 ### Execution
 1. Store your Hugging Face Hub Access Token in your environment/Colab secrets as `HF_TOKEN` (required for Llama/Gemma model gateways).
 2. Upload your French and Japanese `.parquet` test files to the execution path.
-3. Run the cells in `sentiment_classification_benchmark.ipynb` to execute batched, RAM-optimized inference pipelines, compute statistics, and plot confusion matrices.
+3. Run the cells in `sentiment_openllm_multilingual.ipynb` to execute batched, RAM-optimized inference pipelines, compute statistics, and plot confusion matrices.
 
 ---
 
